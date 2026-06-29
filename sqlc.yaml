@@ -1,0 +1,13 @@
+version: "2"
+sql:
+  - engine: "postgresql"
+    queries: "sqlc/queries/"
+    schema: "migrations/"
+    gen:
+      go:
+        package: "queries"
+        out: "internal/queries"
+        sql_package: "database/sql"
+        emit_json_tags: true
+        emit_interface: false
+        emit_empty_slices: true
