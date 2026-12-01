@@ -37,3 +37,6 @@ redis_data/
 
 # Logs
 *.log
+
+# Local implementation notes
+/explaination.md

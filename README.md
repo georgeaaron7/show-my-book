@@ -39,5 +39,3 @@ DATABASE_URL='postgres://bms_user:bms_password@localhost:5433/bms_db?sslmode=dis
 ```
 
 The concurrency test starts 100 attempts for the same seat and checks that exactly one gets the hold. Use `make test-concurrent` with the same database URL to run just that case.
-
-See [the implementation notes](explaination.md) for more on locking and expiry.
